@@ -1,0 +1,18 @@
+# Bağımlılıklar (npm install ile tekrar indirilebilir, yüzlerce MB tutar)
+node_modules/
+
+# Gizli bilgiler: şifreler, API anahtarları, veritabanı adresleri
+.env
+.env.*
+!.env.example
+
+# Derleme çıktıları (kaynak koddan tekrar üretilebilir)
+dist/
+build/
+
+# Log dosyaları
+*.log
+
+# İşletim sisteminin oluşturduğu çöp dosyalar
+.DS_Store
+Thumbs.db
